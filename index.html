@@ -18,7 +18,9 @@
 #lichtblickhof{background:radial-gradient(ellipse at 12% 35%,rgba(87,164,215,.12),transparent 54%),#111315;border-block:1px solid #303238}
 .lichtblickhof-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(28px,5vw,68px);row-gap:24px;align-items:start}
 .lichtblickhof-heading{grid-column:2;grid-row:1}
-#lichtblickhof .section-kicker{color:#8ac8ee;margin:0 0 10px}
+#lichtblickhof .section-kicker{color:#8ac8ee;margin:0 0 19px}
+#lichtblickhof .lichtblickhof-star-i{position:relative;display:inline-block}
+#lichtblickhof .lichtblickhof-star-i::before{content:"";position:absolute;left:50%;top:-.25em;width:.35em;height:.34em;transform:translateX(-50%);background:#ffcc00;clip-path:polygon(47% 0,64% 29%,100% 27%,76% 57%,84% 100%,49% 80%,15% 100%,22% 60%,0 39%,35% 31%);pointer-events:none}
 #lichtblickhof .clean-type-heading{font-size:clamp(38px,4.2vw,62px)!important;margin:0 0 15px!important;overflow-wrap:normal}
 #lichtblickhof .clean-type-heading em{color:#8ac8ee}
 .lichtblickhof-motto{font-size:clamp(19px,1.8vw,25px);font-weight:700;line-height:1.35;color:#fff;margin:0}
@@ -45,7 +47,7 @@
   <div class="container lichtblickhof-grid">
     <div class="lichtblickhof-heading">
       <p class="section-kicker">CHARITY-PROJEKT · SIMRACING FÜR EINEN GUTEN ZWECK</p>
-      <h2 class="clean-type-heading" id="lichtblickhof-title">FÜR DEN <em style="white-space:nowrap"><span style="color:#0f77b1">L</span><span style="color:#ffcc00">I</span><span style="color:#ee7100">C</span><span style="color:#dd0712">H</span><span style="color:#84ae19">T</span><span style="color:#bd1221">B</span><span style="color:#567e2c">L</span><span style="color:#0d3f83">I</span><span style="color:#88bbe0">C</span><span style="color:#cccc00">K</span><span style="color:#b1b3b4">H</span><span style="color:#b1b3b4">O</span><span style="color:#b1b3b4">F</span></em>.</h2>
+      <h2 class="clean-type-heading" id="lichtblickhof-title">FÜR DEN <em style="white-space:nowrap"><span style="color:#0f77b1">L</span><span class="lichtblickhof-star-i" style="color:#ffcc00">I</span><span style="color:#ee7100">C</span><span style="color:#dd0712">H</span><span style="color:#84ae19">T</span><span style="color:#bd1221">B</span><span style="color:#567e2c">L</span><span style="color:#0d3f83">I</span><span style="color:#88bbe0">C</span><span style="color:#cccc00">K</span><span style="color:#b1b3b4">H</span><span style="color:#b1b3b4">O</span><span style="color:#b1b3b4">F</span></em>.</h2>
       <p class="lichtblickhof-motto">Weil jeder Moment im Leben zählt – bis zuletzt.</p>
     </div>
     <figure class="lichtblickhof-cover">
