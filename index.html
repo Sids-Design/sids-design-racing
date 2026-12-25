@@ -48,12 +48,41 @@
 .lichtblickhof-project .charity-preview img{display:block;width:100%;height:auto;aspect-ratio:2048/857;object-fit:contain}
 .lichtblickhof-project .portfolio-description{padding:18px 22px 22px;line-height:1.6}
 @media(max-width:570px){.lichtblickhof-project .charity-wordmark{font-size:clamp(27px,8vw,43px)}.lichtblickhof-project .portfolio-description{padding:16px 16px 20px}}
-</style></head>
+</style>
+<style>
+/* Saisonaler Weihnachtsgruß 2026/27 */
+#weihnachtsgruss{background:radial-gradient(ellipse at 50% 0,rgba(255,131,31,.10),transparent 65%),#0a0b0d;border-bottom:1px solid #303238}
+#weihnachtsgruss[hidden]{display:none!important}
+#weihnachtsgruss .festive-banner{display:block;width:100%;max-width:1914px;height:auto;margin:0 auto}
+#weihnachtsgruss .festive-copy{max-width:840px;text-align:center;padding:clamp(28px,4vw,48px) 0}
+#weihnachtsgruss h2{font-size:clamp(32px,4vw,55px);line-height:1.04;margin:0 auto 18px;font-weight:900;color:#f5f4f2}
+#weihnachtsgruss p{color:#d3d4d7;margin:0 0 12px;font-size:clamp(16px,1.35vw,19px);line-height:1.6}
+#weihnachtsgruss .festive-signature{color:#ff831f;font-weight:700;margin:18px 0 0}
+@media(max-width:570px){#weihnachtsgruss .festive-copy{padding-top:25px;padding-bottom:30px}}
+</style>
+</head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="site-header"><a aria-label="Sids Design Garage Startseite" class="brand" href="#start"><img class="brand-new-logo" alt="Sids Design Garage" src="assets/sids-design-garage-navigation.webp"/></a><button aria-controls="navigation" aria-expanded="false" aria-label="Menü öffnen" class="menu-toggle"><span></span><span></span><span></span></button><nav aria-label="Hauptnavigation" class="navigation" id="navigation"><a href="#start">Start</a><a href="#about">Über mich</a><a href="#racing">Racing</a><a href="#erfolge">Erfolge</a><a href="#liveries">Liveries</a><a href="acc-livery-erstellen-lassen.html">Livery anfragen</a><a href="livery-collection.html">Meine Collection</a><a href="music.html">Music</a><a class="nav-cta" href="#kontakt">Kontakt ↗</a></nav></header>
 <main id="main">
-<section class="hero" id="start"><div class="container hero-layout"><div class="hero-content"><img class="hero-brand-logo" src="assets/sids-design-garage-hero.webp" alt="Sids Design Garage – offizielles Motorsport-Logo" fetchpriority="high"/><p class="eyebrow"><span class="rule"></span> SIMRACING <b>•</b> MOTORSPORT <b>•</b> DESIGN</p><h1 class="clean-type-heading clean-type-hero">BUILT FOR <em>THE RACE</em>.</h1><p class="hero-intro">Leidenschaft auf der Strecke. Präzision im Design.<br/>Willkommen in der Welt von <strong>Sids Design Garage.</strong></p><aside class="hero-music-promo" aria-label="Neues Album von Sids Design Music"><img src="assets/sids-design-music.webp" alt="Sids Design Music" width="84" height="84"/><div class="hero-music-promo-copy"><span>SIDS DESIGN MUSIC · NEUES ALBUM · 22.11.2026</span><strong>SECHS WELTEN – EINE SEELE</strong><a href="music.html#sechs-seelen-eine-welt">NEUES ALBUM ENTDECKEN ↗</a></div></aside><div class="hero-actions"><a class="btn btn-primary" href="#racing">MEINE RACING-WELT ↗</a><a class="btn btn-outline" href="#liveries">LIVERIES ENTDECKEN →</a></div></div><div class="hero-car"><img alt="BMW M4 GT3 mit Rennfahrer am Heck bei Sonnenuntergang auf der Boxengasse" fetchpriority="high" src="assets/built-for-the-race-m4.webp"/><span class="hero-car-caption">BMW M4 GT3 / ORIGINAL SSR LIVERY</span></div></div><div class="hero-foot container"><span>01 / THE STARTING GRID</span><a href="#liveries">SCROLL TO EXPLORE ↓</a></div></section>
+<div id="start">
+<section id="weihnachtsgruss" aria-labelledby="weihnachtsgruss-title">
+  <img class="festive-banner" src="assets/weihnachten-2027.webp" width="1914" height="822" alt="Frohe Weihnachten und ein gutes neues Jahr 2027 – Sids Design Garage. BMW M4 GT3 The Silent Hunter vor einer festlich beleuchteten, verschneiten Boxengasse." fetchpriority="high" decoding="async">
+  <div class="container festive-copy">
+    <h2 id="weihnachtsgruss-title">DANKE FÜR EIN <em>STARKES JAHR.</em></h2>
+    <p>Ein Jahr voller Leidenschaft, Motorsport, kreativer Designs und besonderer Momente geht zu Ende.</p>
+    <p>Ich bedanke mich bei allen Fahrern, Teams, Kunden, Freunden und Unterstützern für euer Vertrauen. Ich wünsche euch und euren Familien frohe Weihnachten, erholsame Feiertage und einen erfolgreichen Start ins neue Jahr.</p>
+    <p>Auch 2027 erwarten uns neue Designs, spannende Projekte und gemeinsame Herausforderungen.</p>
+    <p class="festive-signature">Stay passionate. Keep racing.<br>Euer Sids Design Garage</p>
+  </div>
+</section>
+<script>
+  if (Date.now() >= Date.parse('2027-01-07T00:00:00+01:00')) {
+    document.getElementById('weihnachtsgruss').hidden = true;
+  }
+</script>
+<section class="hero"><div class="container hero-layout"><div class="hero-content"><img class="hero-brand-logo" src="assets/sids-design-garage-hero.webp" alt="Sids Design Garage – offizielles Motorsport-Logo" fetchpriority="high"/><p class="eyebrow"><span class="rule"></span> SIMRACING <b>•</b> MOTORSPORT <b>•</b> DESIGN</p><h1 class="clean-type-heading clean-type-hero">BUILT FOR <em>THE RACE</em>.</h1><p class="hero-intro">Leidenschaft auf der Strecke. Präzision im Design.<br/>Willkommen in der Welt von <strong>Sids Design Garage.</strong></p><aside class="hero-music-promo" aria-label="Neues Album von Sids Design Music"><img src="assets/sids-design-music.webp" alt="Sids Design Music" width="84" height="84"/><div class="hero-music-promo-copy"><span>SIDS DESIGN MUSIC · NEUES ALBUM · 22.11.2026</span><strong>SECHS WELTEN – EINE SEELE</strong><a href="music.html#sechs-seelen-eine-welt">NEUES ALBUM ENTDECKEN ↗</a></div></aside><div class="hero-actions"><a class="btn btn-primary" href="#racing">MEINE RACING-WELT ↗</a><a class="btn btn-outline" href="#liveries">LIVERIES ENTDECKEN →</a></div></div><div class="hero-car"><img alt="BMW M4 GT3 mit Rennfahrer am Heck bei Sonnenuntergang auf der Boxengasse" fetchpriority="high" src="assets/built-for-the-race-m4.webp"/><span class="hero-car-caption">BMW M4 GT3 / ORIGINAL SSR LIVERY</span></div></div><div class="hero-foot container"><span>01 / THE STARTING GRID</span><a href="#liveries">SCROLL TO EXPLORE ↓</a></div></section>
+</div>
 <section class="section section-dark lichtblickhof" id="lichtblickhof" aria-labelledby="lichtblickhof-title">
   <div class="container lichtblickhof-grid">
     <div class="lichtblickhof-heading">
